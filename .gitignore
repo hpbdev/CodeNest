@@ -1,0 +1,25 @@
+# Entorno de desarrollo y configuraciones locales
+*.iml
+.gradle/
+.idea/
+.cxx/
+local.properties
+
+# Archivos de compilación (Evitamos subir cientos de Megabytes)
+build/
+app/build/
+out/
+
+# Archivos de caché e indexación de Android Studio
+.externalNativeBuild/
+.navigation/
+captures/
+
+# Archivos propios del Sistema Operativo (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# SEGURIDAD CRÍTICA: Nunca subir firmas de la aplicación
+*.jks
+*.keystore
+keystore.properties

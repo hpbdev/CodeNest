@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Grupo PRINCIPAL con tamaño de letra normal -->
+    <group android:checkableBehavior="single">
+
+
+        <item
+            android:id="@+id/nav_my_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="Mi Perfil"/>
+        <item
+            android:id="@+id/nav_friends"
+            android:icon="@drawable/ic_guides"
+            android:title="Amigos"/>
+        <item
+            android:id="@+id/nav_my_misions"
+            android:icon="@drawable/ic_missions"
+            android:title="Mis Misiones"/>
+        <item
+            android:id="@+id/nav_saved_guides"
+            android:icon="@drawable/ic_guides"
+            android:title="Guias Guardadas"/>
+        <item
+            android:id="@+id/nav_saved_discussions"
+            android:icon="@drawable/ic_discussions"
+            android:title="Discusiones Guardadas"/>
+
+
+    </group>
+
+    <!-- Separador visual -->
+    <item android:title="">
+        <menu>
+            <!-- Esto crea un separador vacío -->
+        </menu>
+    </item>
+
+    <!-- Grupo de AJUSTES separado al final -->
+    <group android:checkableBehavior="none">
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Opciones"/>
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Cerrar Sesión"/>
+
+    </group>
+
+</menu>
