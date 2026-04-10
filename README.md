@@ -1,4 +1,4 @@
-# 🎓 CodeNest
+# CodeNest
 
 **CodeNest** es una plataforma educativa interactiva nativa para Android, diseñada específicamente para profesores y estudiantes de ciclos técnicos (como DAM). Su objetivo es superar la rigidez de los LMS tradicionales (tipo Moodle) y el "ruido" de los foros genéricos, combinando guías de estudio estructuradas, debates en tiempo real y mecánicas de gamificación.
 
